@@ -6,3 +6,5 @@ Contenido:
 * Interpretador de datos: Leer los datos dejados por el servidor en el buzon y analizarlos para ser clasificados con respecto a los tipos de datos.
 
 "Imagen Diagrama":https://ibb.co/nmXyn88
+
+!https://ibb.co/nmXyn88(Diagrama)!
