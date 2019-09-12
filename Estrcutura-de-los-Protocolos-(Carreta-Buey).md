@@ -14,3 +14,7 @@
 | ------------- | ------------- |
 | Random ID | 1 Byte (0-255) |
 | Sensor ID | 4 Bytes |
+
+### Buzones
+Librería: SYS V message queue
+Key: 63
