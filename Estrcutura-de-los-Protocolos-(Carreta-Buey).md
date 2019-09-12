@@ -16,5 +16,5 @@
 | Sensor ID | 4 Bytes |
 
 ### Buzones
-Librería: SYS V message queue
+Librería: SYS V message queue |
 Key: 63
